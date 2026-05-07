@@ -1,24 +1,32 @@
 <div align="center">
-<h1> Hi, I'm Cristina Molina <img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px> </h1>
+<h1> Hi, I'm Cristina Molina <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> </h1>
 </div>
 
 ![Banner](https://github.com/cmGitHub192/cmGitHub192/assets/150628254/08e52f8a-966f-4401-8abc-2ec41d475e97)
 
-<div align=center>
-    <img src="https://readme-typing-svg.herokuapp.com?color=%236FDA44&size=32&center=true&vCenter=true&width=600&height=50&lines=Computer+Science+Student;Interested+in%3A+Frontend+Dev%2C;AI+and+Cybersecurity" alt="Headline" />
+<div align="center">
+    <img src="https://readme-typing-svg.herokuapp.com?color=%236FDA44&size=32&center=true&vCenter=true&width=850&height=50&lines=Computer+Engineer;Frontend+Developer;UX-Oriented+Engineer;Angular+%7C+Next.js+%7C+React;JavaScript+%7C+Python+%7C+SQL+%7C+Java;Android+Studio+%7C+AI+Enthusiast" alt="Headline" />
 </div>
 
 <h2> About Me </h2>
 
 <img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
 
-- 🔭 I'm a student at "Escuela Politécnica Nacional"
+- 💻 Computer Engineer and Frontend Developer passionate about building modern and intuitive user experiences
   
-- 🌱 I’m currently learning Next.js, Angular
+- 🎨 Focused on UX/UI, responsive design and clean interfaces
   
-- 👯 I’m looking to collaborate on interesting projects
+- 🚀 Working with Angular, Next.js, React and modern frontend technologies
   
-- 💬 Ask me about JavaScript, HTML, CSS, Python, Java, C++, PHP, SQL
+- 🤖 Interested in Artificial Intelligence, scalable applications and smart integrations
+  
+- 🧠 Experience with JavaScript, Python, SQL, PHP, Java and frontend architectures
+  
+- 🌱 Constantly learning new technologies and improving development workflows
+  
+- 👯 Open to collaborate on creative and impactful projects
+  
+- 💬 Ask me about Frontend Development, JavaScript, Python, SQL, AI, Android Studio and UX/UI
 
 <br>  
 <h2> Skills <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
