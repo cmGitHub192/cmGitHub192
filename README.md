@@ -8,7 +8,7 @@
 <!-- ✧ ANIMATED TYPING ✧ -->
 
 <a href="https://github.com/cmGitHub192">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=60&lines=Hello%2C+world!+%E2%99%A1;Frontend+Developer;UX%2FUI+Designer;Artificial+Intelligence+%26+Innovation;Creating+Intelligent+Digital+Experiences;Where+Creativity+Meets+Technology" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=60&lines=Hello%2C+world!+%E2%99%A1;Frontend+Developer;UX%2FUI+Designer;Artificial+Intelligence+%26+Innovation;Creating+Intelligent+Digital+Experiences;Where+Creativity+Meets+Technology" alt="Animated introduction"/>
 </a>
 
 <br/>
@@ -35,13 +35,14 @@
 
 <img align="right" width="280" src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" alt="Development illustration"/>
 
-I'm a **Computer Engineer, Frontend Developer and UX/UI Designer** with a passion for artificial intelligence and creative technology.
+I'm a **Computer Engineer, Frontend Developer and UX/UI Designer** with experience in artificial intelligence and a passion for creative technology.
 
-I love transforming ideas into beautiful, intuitive and intelligent digital experiences, combining human-centered design with modern software development.
+I love transforming ideas into beautiful, intuitive and intelligent digital experiences, combining human-centered design, modern software development and AI.
 
 - 🎨 Designing meaningful and user-centered digital experiences.
 - 💻 Building modern, responsive and accessible web interfaces.
 - 🤖 Developing and integrating AI-powered solutions.
+- 🧠 Working with generative AI, intelligent agents and automation.
 - ✨ Transforming ideas into prototypes and functional products.
 - ☁️ Complementing my expertise with backend and cloud technologies.
 - 🌱 Always curious, learning and exploring new possibilities.
@@ -110,7 +111,7 @@ Generative AI, intelligent agents, automation and AI-powered applications.
 
 <br/><br/>
 
-![UX Research](https://img.shields.io/badge/UX_Research-E0F2FE?style=flat-square&logoColor=075985)
+![UX Research](https://img.shields.io/badge/UX_Research-E0F2FE?style=flat-square)
 ![UI Design](https://img.shields.io/badge/UI_Design-BAE6FD?style=flat-square)
 ![Design Systems](https://img.shields.io/badge/Design_Systems-7DD3FC?style=flat-square)
 ![Prototyping](https://img.shields.io/badge/Prototyping-38BDF8?style=flat-square)
@@ -185,11 +186,15 @@ Generative AI, intelligent agents, automation and AI-powered applications.
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=cmGitHub192&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=BAE6FD&icon_color=38BDF8&include_all_commits=true&count_private=true" alt="GitHub statistics"/>
+<!-- Generated automatically with GitHub Actions -->
 
-<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=cmGitHub192&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DD3FC&text_color=BAE6FD&langs_count=8" alt="Top languages"/>
+<img width="48%" src="./profile/stats.svg" alt="GitHub statistics"/>
+
+<img width="48%" src="./profile/top-langs.svg" alt="Top languages"/>
 
 <br/><br/>
+
+<!-- GitHub Streak -->
 
 <img width="75%" src="https://streak-stats.demolab.com?user=cmGitHub192&hide_border=true&background=0D1117&ring=7DD3FC&fire=38BDF8&currStreakLabel=7DD3FC&currStreakNum=BAE6FD&sideNums=BAE6FD&sideLabels=7DD3FC&dates=94A3B8" alt="GitHub streak"/>
 
@@ -197,27 +202,23 @@ Generative AI, intelligent agents, automation and AI-powered applications.
 
 ---
 
-<!-- ✧ CONTRIBUTION ACTIVITY ✧ -->
+<!-- ✧ ANIMATED CONTRIBUTION SNAKE ✧ -->
 
 ## 🌊 Making waves, one commit at a time
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=cmGitHub192&bg_color=0D1117&color=7DD3FC&line=38BDF8&point=E0F2FE&area=true&area_color=BAE6FD&hide_border=true" alt="Contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/snake.svg"/>
+  <img width="100%" alt="Animated GitHub contribution snake" src="./profile/snake.svg"/>
+</picture>
+
+<br/><br/>
+
+<i>Every little contribution makes a difference. 🩵</i>
 
 </div>
-
-<!--
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cmGitHub192/cmGitHub192/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cmGitHub192/cmGitHub192/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/cmGitHub192/cmGitHub192/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</div>
--->
 
 ---
 
